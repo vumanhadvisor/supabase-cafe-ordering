@@ -22,7 +22,7 @@ const { data: orderId, error } = await supabase.rpc('place_order', {
 })
 ```
 
-Without Supabase: `./test/run.sh` starts a temporary Postgres (15 or newer), runs everything and cleans up.
+Without Supabase: `sh test/run.sh` starts a temporary Postgres (15 or newer), runs everything and cleans up.
 
 ## Why it looks like this
 
